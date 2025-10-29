@@ -1,0 +1,13 @@
+"use client"
+
+import { Badge } from "@/components/ui/badge"
+
+export function MockBadge() {
+  return (
+    <div className="fixed bottom-4 right-4 z-50">
+      <Badge variant="secondary" className="bg-yellow-100 text-yellow-800 border-yellow-300">
+        MVP Demo
+      </Badge>
+    </div>
+  )
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "dev-001",
+    "name": "Quinta do Lago Residences",
+    "location": "Quinta do Lago",
+    "city": "Faro",
+    "developer": "Grupo Imobiliário Premium",
+    "launchDate": "2024-03-15",
+    "completionDate": "2026-12-31",
+    "totalUnits": 120,
+    "availableUnits": 87,
+    "priceRange": {
+      "min": 450000,
+      "max": 1200000
+    },
+    "images": ["/luxury-residential-facade.png", "/rooftop-pool-deck.png", "/fitness-center-gym.png"],
+    "amenities": [
+      "Piscina infinita",
+      "Ginásio",
+      "Spa",
+      "Concierge 24h",
+      "Jardins paisagísticos",
+      "Estacionamento subterrâneo"
+    ],
+    "description": "Desenvolvimento de luxo com apartamentos T1 a T4 e penthouses, localizado na prestigiada Quinta do Lago. Acabamentos premium e vista para o campo de golfe.",
+    "status": "selling",
+    "featured": true
+  },
+  {
+    "id": "dev-002",
+    "name": "Urban Living Porto",
+    "location": "Cedofeita",
+    "city": "Porto",
+    "developer": "Porto Developments",
+    "launchDate": "2024-01-20",
+    "completionDate": "2025-08-30",
+    "totalUnits": 85,
+    "availableUnits": 23,
+    "priceRange": {
+      "min": 280000,
+      "max": 650000
+    },
+    "images": ["/urban-apartment-interior.png", "/rooftop-terrace-city-view.png", "/modern-lobby.png"],
+    "amenities": ["Terraço comum", "Coworking", "Bike storage", "Lavandaria comum", "Jardim vertical"],
+    "description": "Apartamentos modernos no coração do Porto, com design contemporâneo e acabamentos de qualidade. Ideal para jovens profissionais e investidores.",
+    "status": "selling",
+    "featured": true
+  },
+  {
+    "id": "dev-003",
+    "name": "Green Valley Homes",
+    "location": "Sintra",
+    "city": "Sintra",
+    "developer": "EcoHomes Portugal",
+    "launchDate": "2024-06-01",
+    "completionDate": "2027-03-31",
+    "totalUnits": 45,
+    "availableUnits": 45,
+    "priceRange": {
+      "min": 520000,
+      "max": 980000
+    },
+    "images": [
+      "/gated-community-houses.png",
+      "/private-club-pool.png",
+      "/modern-house-exterior.png",
+      "/landscaped-gardens.png"
+    ],
+    "amenities": [
+      "Clube privado",
+      "Piscina comunitária",
+      "Campos de ténis",
+      "Parque infantil",
+      "Trilhos pedestres",
+      "Segurança 24h"
+    ],
+    "description": "Condomínio fechado de moradias ecológicas em Sintra, rodeado pela natureza. Construção sustentável com painéis solares e sistemas de aproveitamento de águas pluviais.",
+    "status": "pre-launch",
+    "featured": true
+  }
+]

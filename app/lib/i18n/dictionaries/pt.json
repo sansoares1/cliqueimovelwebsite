@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "title": "Encontre o Seu Imóvel Perfeito",
+    "subtitle": "Descubra desenvolvimentos exclusivos e propriedades premium em Portugal",
+    "searchPlaceholder": "Pesquisar por localização, tipo de imóvel..."
+  },
+  "sections": {
+    "featuredDevelopments": "Desenvolvimentos em Destaque",
+    "featuredResale": "Propriedades em Destaque",
+    "viewAll": "Ver Todos"
+  },
+  "cards": {
+    "from": "A partir de",
+    "bedrooms": "quartos",
+    "bathrooms": "casas de banho",
+    "area": "área",
+    "moreInfo": "Mais Info",
+    "scheduleVisit": "Agendar Visita"
+  },
+  "development": {
+    "delivery": "Entrega",
+    "units_available": "unidades disponíveis"
+  },
+  "lead": {
+    "title": "Agendar Visita",
+    "more_info": "Mais Info"
+  },
+  "status": {
+    "launch": "Lançamento",
+    "under_construction": "Em Construção",
+    "ready": "Pronto"
+  },
+  "home": {
+    "cta_search": "Pesquisar"
+  },
+  "explore": {
+    "filters": "Filtros",
+    "all_cities": "Todas as cidades",
+    "all": "Todos",
+    "seg_developments": "Empreendimentos",
+    "seg_resale": "Revenda",
+    "price": "Preço",
+    "any_price": "Qualquer preço",
+    "any": "Qualquer"
+  },
+  "cards": {
+    "bedrooms": "Quartos"
+  }
+}

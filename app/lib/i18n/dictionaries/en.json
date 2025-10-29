@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "title": "Find Your Perfect Property",
+    "subtitle": "Discover exclusive developments and premium properties in Portugal",
+    "searchPlaceholder": "Search by location, property type..."
+  },
+  "sections": {
+    "featuredDevelopments": "Featured Developments",
+    "featuredResale": "Featured Properties",
+    "viewAll": "View All"
+  },
+  "cards": {
+    "from": "From",
+    "bedrooms": "bedrooms",
+    "bathrooms": "bathrooms",
+    "area": "area",
+    "moreInfo": "More Info",
+    "scheduleVisit": "Schedule Visit"
+  },
+  "development": {
+    "delivery": "Delivery",
+    "units_available": "units available"
+  },
+  "lead": {
+    "title": "Schedule Visit",
+    "more_info": "More Info"
+  },
+  "status": {
+    "launch": "Launch",
+    "under_construction": "Under Construction",
+    "ready": "Ready"
+  },
+  "home": {
+    "cta_search": "Search"
+  },
+  "explore": {
+    "filters": "Filters",
+    "all_cities": "All cities",
+    "all": "All",
+    "seg_developments": "Developments",
+    "seg_resale": "Resale",
+    "price": "Price",
+    "any_price": "Any price",
+    "any": "Any"
+  },
+  "cards": {
+    "bedrooms": "Bedrooms"
+  }
+}

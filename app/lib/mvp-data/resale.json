@@ -1,0 +1,166 @@
+[
+  {
+    "id": "prop-001",
+    "title": "Apartamento T3 com Vista Mar",
+    "location": "Cascais Centro",
+    "city": "Cascais",
+    "price": 750000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 120,
+    "type": "apartment",
+    "images": [
+      "/modern-apartment-living-room.png",
+      "/modern-kitchen-island.png",
+      "/city-view-bedroom.png",
+      "/marble-bathroom.png"
+    ],
+    "features": ["Vista mar", "Varanda", "Ar condicionado", "Cozinha equipada", "Lugar de garagem", "Arrecadação"],
+    "description": "Magnífico apartamento T3 no centro de Cascais, com vista deslumbrante sobre o mar. Totalmente remodelado com materiais de primeira qualidade.",
+    "agent": {
+      "name": "Ana Silva",
+      "phone": "+351 91 234 5678",
+      "email": "ana.silva@cliqueimovel.pt"
+    },
+    "featured": true
+  },
+  {
+    "id": "prop-002",
+    "title": "Moradia V4 com Piscina",
+    "location": "Oeiras",
+    "city": "Oeiras",
+    "price": 1200000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 280,
+    "type": "house",
+    "images": [
+      "/luxury-house-exterior-pool.png",
+      "/spacious-living-room-fireplace.png",
+      "/gourmet-kitchen-island.png",
+      "/luxurious-master-suite.png"
+    ],
+    "features": ["Piscina", "Jardim", "Garagem para 2 carros", "Lareira", "Barbecue", "Ar condicionado"],
+    "description": "Moradia de luxo V4 em Oeiras, com piscina e jardim privativo. Excelente localização e acabamentos premium.",
+    "agent": {
+      "name": "João Santos",
+      "phone": "+351 92 345 6789",
+      "email": "joao.santos@cliqueimovel.pt"
+    },
+    "featured": true
+  },
+  {
+    "id": "prop-003",
+    "title": "Penthouse T4 Duplex",
+    "location": "Avenidas Novas",
+    "city": "Lisboa",
+    "price": 1850000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 200,
+    "type": "penthouse",
+    "images": [
+      "/penthouse-terrace-city-view.png",
+      "/modern-duplex-living.png",
+      "/rooftop-barbecue.png",
+      "/luxury-bathroom-bathtub.png"
+    ],
+    "features": [
+      "Terraço privativo",
+      "Vista panorâmica",
+      "Duplex",
+      "Elevador privativo",
+      "Jacuzzi",
+      "Sistema domótica"
+    ],
+    "description": "Penthouse exclusivo T4 duplex nas Avenidas Novas, com terraço privativo e vista panorâmica sobre Lisboa. O máximo em luxo e conforto.",
+    "agent": {
+      "name": "Maria Costa",
+      "phone": "+351 93 456 7890",
+      "email": "maria.costa@cliqueimovel.pt"
+    },
+    "featured": true
+  },
+  {
+    "id": "prop-004",
+    "title": "Studio Moderno Centro Lisboa",
+    "location": "Chiado",
+    "city": "Lisboa",
+    "price": 320000,
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "area": 45,
+    "type": "apartment",
+    "images": [
+      "/compact-studio-apartment.png",
+      "/efficient-kitchen.png",
+      "/modern-small-bathroom.png",
+      "/balcony-city-view.png"
+    ],
+    "features": ["Totalmente mobilado", "Varanda", "Ar condicionado", "Cozinha equipada", "Internet fibra", "Portaria"],
+    "description": "Studio moderno no coração do Chiado, ideal para investimento ou primeira habitação. Totalmente equipado e pronto a habitar.",
+    "agent": {
+      "name": "Pedro Oliveira",
+      "phone": "+351 94 567 8901",
+      "email": "pedro.oliveira@cliqueimovel.pt"
+    },
+    "featured": true
+  },
+  {
+    "id": "prop-005",
+    "title": "Moradia Clássica V5",
+    "location": "Estoril",
+    "city": "Cascais",
+    "price": 2100000,
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 350,
+    "type": "house",
+    "images": [
+      "/classic-mansion-exterior.png",
+      "/elegant-classic-living-room.png",
+      "/formal-dining-room.png",
+      "/landscaped-gardens.png"
+    ],
+    "features": ["Arquitetura clássica", "Jardim maduro", "Piscina", "Biblioteca", "Adega", "Garagem tripla"],
+    "description": "Magnífica moradia clássica V5 no Estoril, com arquitetura tradicional portuguesa e jardins maduros. Uma propriedade única com história.",
+    "agent": {
+      "name": "Sofia Mendes",
+      "phone": "+351 95 678 9012",
+      "email": "sofia.mendes@cliqueimovel.pt"
+    },
+    "featured": true
+  },
+  {
+    "id": "prop-006",
+    "title": "Apartamento T2 Renovado",
+    "location": "Príncipe Real",
+    "city": "Lisboa",
+    "price": 580000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 85,
+    "type": "apartment",
+    "images": [
+      "/modern-apartment-living-room.png",
+      "/modern-kitchen-island.png",
+      "/city-view-bedroom.png",
+      "/marble-bathroom.png"
+    ],
+    "features": [
+      "Totalmente renovado",
+      "Tetos altos",
+      "Pavimento em madeira",
+      "Cozinha moderna",
+      "Duas casas de banho",
+      "Muita luz natural"
+    ],
+    "description": "Apartamento T2 completamente renovado no trendy Príncipe Real. Combina o charme clássico lisboeta com o conforto moderno.",
+    "agent": {
+      "name": "Ricardo Ferreira",
+      "phone": "+351 96 789 0123",
+      "email": "ricardo.ferreira@cliqueimovel.pt"
+    },
+    "featured": true
+  }
+]

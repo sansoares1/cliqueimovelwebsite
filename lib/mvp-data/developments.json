@@ -1,0 +1,131 @@
+[
+  {
+    "id": "dev-001",
+    "slug": "residencial-quinta-das-flores",
+    "name": "Residencial Quinta das Flores",
+    "builder": "Construtora Premium",
+    "city": "Lisboa",
+    "district": "Benfica",
+    "status": "launch",
+    "deliveryQuarter": "Q2 2025",
+    "heroImage": "/luxury-residential-facade.png",
+    "gallery": [
+      "/luxury-residential-facade.png",
+      "/modern-apartment-living-room.png",
+      "/rooftop-pool-deck.png",
+      "/fitness-center-gym.png"
+    ],
+    "amenities": ["Piscina no terraço", "Ginásio", "Concierge 24h", "Jardim privado", "Estacionamento", "Elevador"],
+    "description": "Um empreendimento exclusivo no coração de Benfica, oferecendo apartamentos modernos com acabamentos de luxo e uma localização privilegiada próxima ao metro e principais acessos da cidade.",
+    "startingPrice": 350000,
+    "units": [
+      {
+        "id": "unit-001",
+        "typology": "T1",
+        "area": 65,
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "price": 350000,
+        "available": true
+      },
+      {
+        "id": "unit-002",
+        "typology": "T2",
+        "area": 85,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "price": 450000,
+        "available": true
+      },
+      {
+        "id": "unit-003",
+        "typology": "T3",
+        "area": 120,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "price": 650000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": "dev-002",
+    "slug": "cascais-bay-residence",
+    "name": "Cascais Bay Residence",
+    "builder": "Oceanic Developments",
+    "city": "Cascais",
+    "district": "Cascais e Estoril",
+    "status": "under_construction",
+    "deliveryQuarter": "Q4 2025",
+    "heroImage": "/urban-apartment-interior.png",
+    "gallery": [
+      "/urban-apartment-interior.png",
+      "/rooftop-terrace-city-view.png",
+      "/modern-lobby.png",
+      "/fitness-center-gym.png"
+    ],
+    "amenities": ["Vista para o mar", "Piscina infinita", "Spa", "Ginásio", "Concierge", "Estacionamento subterrâneo"],
+    "description": "Luxuoso condomínio frente mar em Cascais, com apartamentos de alto padrão e vista deslumbrante para a baía. Acabamentos premium e localização única a poucos metros da praia.",
+    "startingPrice": 750000,
+    "units": [
+      {
+        "id": "unit-004",
+        "typology": "T2",
+        "area": 95,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "price": 750000,
+        "available": true
+      },
+      {
+        "id": "unit-005",
+        "typology": "T3",
+        "area": 140,
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "price": 1200000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "dev-003",
+    "slug": "porto-urban-living",
+    "name": "Porto Urban Living",
+    "builder": "Northern Properties",
+    "city": "Porto",
+    "district": "Cedofeita",
+    "status": "ready",
+    "deliveryQuarter": "Q1 2024",
+    "heroImage": "/gated-community-houses.png",
+    "gallery": [
+      "/gated-community-houses.png",
+      "/private-club-pool.png",
+      "/modern-house-exterior.png",
+      "/landscaped-gardens.png"
+    ],
+    "amenities": ["Jardins paisagísticos", "Clube privado", "Piscina", "Playground", "Segurança 24h", "Estacionamento"],
+    "description": "Moderno empreendimento no centro histórico do Porto, combinando arquitetura contemporânea com o charme tradicional da cidade. Apartamentos prontos para morar com excelente conectividade.",
+    "startingPrice": 280000,
+    "units": [
+      {
+        "id": "unit-007",
+        "typology": "Studio",
+        "area": 45,
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "price": 280000,
+        "available": true
+      },
+      {
+        "id": "unit-008",
+        "typology": "T1",
+        "area": 60,
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "price": 320000,
+        "available": true
+      }
+    ]
+  }
+]

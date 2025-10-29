@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "title": "Encuentra Tu Propiedad Perfecta",
+    "subtitle": "Descubre desarrollos exclusivos y propiedades premium en Portugal",
+    "searchPlaceholder": "Buscar por ubicación, tipo de propiedad..."
+  },
+  "sections": {
+    "featuredDevelopments": "Desarrollos Destacados",
+    "featuredResale": "Propiedades Destacadas",
+    "viewAll": "Ver Todos"
+  },
+  "cards": {
+    "from": "Desde",
+    "bedrooms": "dormitorios",
+    "bathrooms": "baños",
+    "area": "área",
+    "moreInfo": "Más Info",
+    "scheduleVisit": "Programar Visita"
+  },
+  "development": {
+    "delivery": "Entrega",
+    "units_available": "unidades disponibles"
+  },
+  "lead": {
+    "title": "Programar Visita",
+    "more_info": "Más Info"
+  },
+  "status": {
+    "launch": "Lanzamiento",
+    "under_construction": "En Construcción",
+    "ready": "Listo"
+  },
+  "home": {
+    "cta_search": "Buscar"
+  },
+  "explore": {
+    "filters": "Filtros",
+    "all_cities": "Todas las ciudades",
+    "all": "Todos",
+    "seg_developments": "Obra nueva",
+    "seg_resale": "Reventa",
+    "price": "Precio",
+    "any_price": "Cualquier precio",
+    "any": "Cualquiera"
+  },
+  "cards": {
+    "bedrooms": "Dormitorios"
+  }
+}

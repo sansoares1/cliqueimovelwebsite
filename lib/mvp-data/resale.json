@@ -1,0 +1,112 @@
+[
+  {
+    "id": "prop-001",
+    "slug": "apartamento-t3-vista-rio-lisboa",
+    "title": "Apartamento T3 com Vista Rio",
+    "type": "apartment",
+    "city": "Lisboa",
+    "district": "Parque das Nações",
+    "price": 650000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 125,
+    "condition": "renovated",
+    "energyRating": "A+",
+    "heroImage": "/modern-apartment-living-room.png",
+    "gallery": [
+      "/modern-apartment-living-room.png",
+      "/modern-kitchen-island.png",
+      "/city-view-bedroom.png",
+      "/marble-bathroom.png"
+    ],
+    "description": "Magnífico apartamento T3 totalmente renovado com vista deslumbrante para o Rio Tejo. Localizado no prestigiado Parque das Nações, próximo ao Oceanário e centro comercial Vasco da Gama.",
+    "features": [
+      "Varanda",
+      "Ar condicionado",
+      "Elevador",
+      "Arrecadação",
+      "Estacionamento",
+      "Vista rio",
+      "Cozinha equipada"
+    ],
+    "agent": {
+      "name": "Ana Silva",
+      "phone": "+351 912 345 678",
+      "email": "ana.silva@cliqueimovel.com",
+      "photo": "/professional-woman-realtor.png"
+    }
+  },
+  {
+    "id": "prop-002",
+    "slug": "moradia-t4-piscina-cascais",
+    "title": "Moradia T4 com Piscina",
+    "type": "house",
+    "city": "Cascais",
+    "district": "Alcabideche",
+    "price": 1250000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 280,
+    "condition": "new",
+    "energyRating": "A",
+    "heroImage": "/luxury-house-exterior-pool.png",
+    "gallery": [
+      "/luxury-house-exterior-pool.png",
+      "/spacious-living-room-fireplace.png",
+      "/gourmet-kitchen-island.png",
+      "/luxurious-master-suite.png"
+    ],
+    "description": "Espetacular moradia T4 de arquitetura contemporânea na prestigiada Quinta da Marinha. Com piscina, jardim privativo e acabamentos de luxo, oferece o máximo conforto e privacidade.",
+    "features": [
+      "Piscina",
+      "Jardim",
+      "Garagem para 2 carros",
+      "Lareira",
+      "Ar condicionado",
+      "Sistema de segurança",
+      "Cozinha gourmet"
+    ],
+    "agent": {
+      "name": "João Santos",
+      "phone": "+351 918 765 432",
+      "email": "joao.santos@cliqueimovel.com",
+      "photo": "/professional-realtor.png"
+    }
+  },
+  {
+    "id": "prop-003",
+    "slug": "loft-moderno-centro-porto",
+    "title": "Loft Moderno no Centro",
+    "type": "loft",
+    "city": "Porto",
+    "district": "Cedofeita",
+    "price": 380000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 85,
+    "condition": "renovated",
+    "energyRating": "B+",
+    "heroImage": "/penthouse-terrace-city-view.png",
+    "gallery": [
+      "/penthouse-terrace-city-view.png",
+      "/modern-duplex-living.png",
+      "/rooftop-barbecue.png",
+      "/luxury-bathroom-bathtub.png"
+    ],
+    "description": "Exclusivo loft no coração do Porto, numa zona vibrante e cultural. Espaço amplo e luminoso com pé direito alto, ideal para quem procura um estilo de vida urbano e sofisticado.",
+    "features": [
+      "Pé direito alto",
+      "Terraço privativo",
+      "Ar condicionado",
+      "Cozinha americana",
+      "Parquet",
+      "Vidros duplos"
+    ],
+    "agent": {
+      "name": "Maria Costa",
+      "phone": "+351 925 111 222",
+      "email": "maria.costa@cliqueimovel.com",
+      "photo": "/professional-realtor-woman-smiling.png"
+    }
+  }
+]
